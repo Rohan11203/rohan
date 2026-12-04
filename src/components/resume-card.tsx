@@ -46,11 +46,11 @@ export const ResumeCard = ({
     >
       <Card className="flex">
         <div className="flex-none">
-          <Avatar className="border size-12 m-auto bg-muted-background dark:bg-foreground">
+          <Avatar className="h-12 w-[4.75rem] rounded-md border m-auto bg-white">
             <AvatarImage
               src={logoUrl}
               alt={altText}
-              className="object-contain"
+              className="aspect-auto h-full w-full object-contain p-1"
             />
             <AvatarFallback>{altText[0]}</AvatarFallback>
           </Avatar>

@@ -81,7 +81,7 @@ export const DATA = {
       badges: [],
       location: "Remote",
       title: "Full Stack Developer",
-      logoUrl: "",
+      logoUrl: "/marrina-logo.png",
       start: "Aug 2026",
       description: [
         "Developing Moduly, an AI-powered SaaS platform, across the frontend, Node.js backend, and Python AI services.",
