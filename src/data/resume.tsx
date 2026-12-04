@@ -3,34 +3,38 @@ import { HomeIcon, NotebookIcon } from "lucide-react";
 
 export const DATA = {
   name: "Rohan Shikhare",
-  initials: "DV",
+  initials: "RS",
   url: "https://res.cloudinary.com/dhaqlhoe7/image/upload/v1750160555/WhatsApp_Image_2025-06-17_at_17.09.35_880cc39e_kaoy4b.jpg",
   location: "India, Mumbai",
   locationLink: "",
   description:
-    "Building clean, scalable web apps using Typescript, React, and Next — focused on real-world problem solving.",
+    "Full Stack Developer building production web apps and AI-powered platforms with React, Next.js, Node.js, and AWS.",
   summary:
-    "Software engineer with experience developing scalable web applications using React, Node.js, and TypeScript. Currently expanding into systems programming, computer architecture, and low-level software development to build a deeper understanding of how modern computers and software operate. Passionate about continuous learning, problem solving, and creating efficient, high-quality software.",
+    "Full Stack Developer experienced in building and maintaining production web applications, backend services, and AI-powered platforms. Skilled in JavaScript, TypeScript, Python, React, Next.js, and Node.js, with hands-on work in multi-stage LLM orchestration, AI API integrations, background job processing, REST APIs, and AWS deployments.",
   avatarUrl: "/profile.jpg",
   skills: [
     "React",
     "Next.js",
-    "docker",
-    "Typescript",
+    "TypeScript",
+    "JavaScript",
     "Python",
     "Node.js",
-    "Postgres",
-    "MongoDB",
-    "Websockets",
     "Express",
-    "devops",
+    "FastAPI",
+    "PostgreSQL",
+    "MongoDB",
+    "Supabase",
+    "Redis",
+    "AWS",
+    "Docker",
+    "CI/CD",
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
     // { href: "/blog", icon: NotebookIcon, label: "Blog" },
   ],
   contact: {
-    email: "rohanshikhare410@example.com",
+    email: "rohanshikhare410@gmail.com",
     tel: "",
     social: {
       GitHub: {
@@ -72,6 +76,22 @@ export const DATA = {
 
   work: [
     {
+      company: "Marrina Decisions Tech Ltd.",
+      href: "",
+      badges: [],
+      location: "Remote",
+      title: "Full Stack Developer",
+      logoUrl: "",
+      start: "Aug 2026",
+      description: [
+        "Developing Moduly, an AI-powered SaaS platform, across the frontend, Node.js backend, and Python AI services.",
+        "Contributing to an AI orchestration pipeline that coordinates LLM and vision models, background workers, and document processing.",
+        "Integrated OpenRouter and Replicate for content generation and AI image workflows.",
+        "Improved AI-generated email and landing page templates, including HTML validation and responsive rendering.",
+        "Managed AWS deployments with EC2, S3, CloudFront, Route 53, and CI/CD, and tracked model usage costs.",
+      ],
+    },
+    {
       company: "OceanLab Technologies",
       href: "",
       badges: [],
@@ -79,6 +99,7 @@ export const DATA = {
       title: "Full Stack Developer",
       logoUrl: "/oceanlabs_logo.jpg",
       start: "Oct 2025",
+      end: "Aug 2026",
       description: [
         "Developed production web apps across hospitality, SaaS, and healthcare using React, Next.js, TypeScript, and AWS.",
         "Vacation Rental Platform: Built booking features with React, Supabase, and Stripe payments.",
@@ -87,28 +108,16 @@ export const DATA = {
         "Health Tracking Platform: Built features for logging and visualizing cycle data with a responsive frontend.",
       ],
     },
-    {
-      company: "Freelance",
-      href: "",
-      badges: [],
-      location: "Toronto, ON",
-      title: "Freelance Developer",
-      logoUrl: "/freelance.jpg",
-      start: "Dec 2024",
-      end: "April 2025",
-      description:
-        "I’ve independently developed custom web projects for various college students—bringing their ideas to life with React, Node.js, and MongoDB—and successfully sold these solutions at competitive rates.",
-    },
   ],
   education: [
     {
       school: "University of Mumbai",
       href: "https://mu.ac.in/",
       degree:
-        "Bachelor's Degree of Computer Science in Information Technology (BCS.IT)",
+        "Bachelor of Science in Information Technology (B.Sc. IT), 8.2 CGPA",
       logoUrl: "/uniMumbai.png",
-      start: "2022",
-      end: "2025",
+      start: "Aug 2022",
+      end: "Mar 2025",
     },
   ],
   projects: [
